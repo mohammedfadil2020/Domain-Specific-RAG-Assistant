@@ -6,7 +6,17 @@ This project is a Retrieval-Augmented Generation (RAG) chatbot that leverages yo
 
 ## 🚀 Quick Start
 
-### 1. **Pull or Load the Ollama Model**
+### 1. **Set Up Python Virtual Environment**
+
+It's recommended to use a Python virtual environment:
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+```
+
+### 2. **Pull or Load the Ollama Model**
 
 Make sure you have [Ollama](https://ollama.com/) installed and running:
 

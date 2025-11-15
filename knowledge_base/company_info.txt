@@ -1,0 +1,58 @@
+Company Profile: Aethel Systems Corp.
+General Company Information and Vision
+Company Name: Aethel Systems Corp.
+
+Founded: October 2018, by Dr. Elara Vance (CEO) and Mr. Nolan Kress (CTO).
+
+Headquarters: Global Hub in Seattle, WA. EMEA Operations Center located in Dublin, Ireland.
+
+Mission Statement: To enable sustainable and highly-performant computing solutions for the modern distributed enterprise, focusing on ethical AI development and environmental stewardship. Our target is to achieve net-zero carbon operations by Q4 2028.
+
+Core Philosophy: Performance, Sustainability, and Transparency. We champion a "data-light" philosophy, prioritizing computational efficiency over raw resource consumption.
+
+Core Products and Platforms
+1. The 'Veridian' Data Platform (Flagship)
+Veridian is our flagship enterprise data warehousing and orchestration solution. It features real-time, zero-latency data ingestion from over 50 disparate sources using a standardized gRPC pipeline. It is engineered for petabyte-scale datasets.
+
+Unique Feature: Uses a proprietary compression algorithm called Eco-Compress v2.1, which achieves an average storage reduction of 40% without loss of fidelity, directly contributing to lower operational carbon footprints.
+Infrastructure Compatibility: Fully compatible with AWS S3, Azure Blob Storage, Google Cloud Storage, and on-premise Kubernetes clusters running version 1.25 or newer.
+Deployment Options: Available as a cloud-hosted SaaS (AWS/Azure) or an on-premise containerized deployment.
+Pricing: Tiered licensing starts at $5,000 USD per month for the 'Essentials' tier (up to 10TB data volume).
+2. 'Syntro' Predictive Analytics Suite
+Syntro is our modular AI-powered toolset for sales forecasting, inventory optimization, and logistics modeling. It utilizes the Aethel-Core 3.0 proprietary neural network for predicting quarterly sales trends with a confirmed 94% accuracy rate (as of Q3 2025 audit). The core models are written in Python and require the client to install a minimum of TensorFlow 2.8.
+
+Integration: Designed to integrate directly with Veridian for high-speed data access via internal APIs.
+Model Training: Clients can request custom fine-tuning of the Aethel-Core model for specialized inventory patterns. This service is billed at $200/hour.
+Availability: Offered exclusively as a Software-as-a-Service (SaaS) subscription.
+3. 'Nexus' Client Reporting Interface
+Nexus is a lightweight, embeddable dashboard framework designed to visualize data from the Veridian platform. It supports real-time data streaming and custom widget creation.
+
+Technology Stack: Built using React and TypeScript.
+Data Transport: Communication between Nexus and Veridian relies solely on GraphQL queries for efficient data fetching.
+Licensing: Free to use for all clients subscribed to the 'Veridian' platform.
+Available Services and Support
+Aethel Systems provides a tiered service structure. The simplest service we offer is the Standard Support Plan.
+
+Service Tier	Included Features	Response Time (Critical Issues)	Price (Annual)
+Standard Support	24/7 self-service portal access, Email support during business hours (9am-5pm PST).	8 business hours	Included with all licenses
+Premium Support	All Standard features, Dedicated Account Manager, Direct phone line to L2 Engineers, quarterly performance reviews.	2 hours	15% of total license cost
+On-Site Consulting	Custom integration support, System architecture review, Team training workshops focusing on Veridian/Syntro APIs.	N/A (Project-based)	Quoted per project (Avg. $1,500/day)
+Policies and Legal Documents
+Return and Refund Policy (Updated: March 2025)
+Our policy governs all licensed software, including Veridian and Syntro.
+
+Subscription Cancellation: Monthly subscriptions can be canceled at any time. The cancellation takes effect at the end of the current billing period. No prorated refunds are issued for partial months.
+Annual Refunds: A full refund may be issued for annual subscriptions only if the product is proven to be non-functional and the issue cannot be resolved by our L3 engineering team within 30 days of the client's initial support ticket. This applies to the first year of subscription only.
+Consulting Fees: Fees for On-Site Consulting are non-refundable once the project scope is signed and initial work (defined as 10% of total quoted hours) has commenced.
+Data Retention Policy (New: June 2025)
+Upon termination of a client contract, all client data stored on the Veridian platform will be retained for a maximum of 90 days. After this 90-day grace period, all associated data, backups, and user credentials will be securely and permanently destroyed from all Aethel Systems servers using a triple-pass wiping protocol to ensure irreversible deletion and GDPR compliance.
+
+Technical Specifications and Connectivity
+Network Services and APIs
+Aethel Systems prioritizes RESTful architecture for external communication and gRPC for internal, high-speed data piping. All primary client data access to the Veridian platform is handled via our Aethel-Connect REST API. This API utilizes JSON for request and response payloads and requires OAuth 2.0 with annual key rotation for all authentication. We support the following protocols for data ingestion: SFTP, HTTPS/TLS 1.3, and direct Apache Kafka connection streams.
+
+Data Security and Compliance
+All data at rest is encrypted using AES-256 standards, specifically using a FIPS 140-2 validated module. Data in transit is secured exclusively using TLS 1.3. We are fully compliant with GDPR (Europe), CCPA (California), and HIPAA standards (for US healthcare clients using a specialized Veridian module).
+
+Development Environment
+We mandate the use of GitLab for all internal source control and utilize Jenkins for continuous integration (CI/CD) pipelines.
